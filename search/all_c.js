@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['k_0',['k',['../namespacepism_a7343afff8d353b59dbdec563bd896812.html#a7343afff8d353b59dbdec563bd896812',1,'pism::k'],['../namespacepism_1_1hydrology_a43ff7180d2c0024aaf9da724f7b5ef14.html#a43ff7180d2c0024aaf9da724f7b5ef14',1,'pism::hydrology::K()'],['../structpism_1_1fem_1_1Element3_1_1GlobalIndex_a2bcf503b43d6fd40a15329825d5a9ae6.html#a2bcf503b43d6fd40a15329825d5a9ae6',1,'pism::fem::Element3::GlobalIndex::k'],['../structTestNConstants_a312083c0b3c8b46efe0efbe9fc5de051.html#a312083c0b3c8b46efe0efbe9fc5de051',1,'TestNConstants::k']]],
+  ['k_0',['k',['../namespacepism_1_1hydrology_a43ff7180d2c0024aaf9da724f7b5ef14.html#a43ff7180d2c0024aaf9da724f7b5ef14',1,'pism::hydrology::K()'],['../namespacepism_a7343afff8d353b59dbdec563bd896812.html#a7343afff8d353b59dbdec563bd896812',1,'pism::k'],['../structpism_1_1fem_1_1Element3_1_1GlobalIndex_a2bcf503b43d6fd40a15329825d5a9ae6.html#a2bcf503b43d6fd40a15329825d5a9ae6',1,'pism::fem::Element3::GlobalIndex::k'],['../structTestNConstants_a312083c0b3c8b46efe0efbe9fc5de051.html#a312083c0b3c8b46efe0efbe9fc5de051',1,'TestNConstants::k']]],
   ['k_5fbedrock_1',['k_BEDROCK',['../exactTestO_8c_af05d6c40b7e1d1694bc322af8ec12a1d.html#af05d6c40b7e1d1694bc322af8ec12a1d',1,'exactTestO.c']]],
   ['k_5fbr_2',['k_BR',['../exactTestK_8c_aef865b9b807cb3a0419db3858f38bbc8.html#aef865b9b807cb3a0419db3858f38bbc8',1,'exactTestK.c']]],
   ['k_5ffrom_5ft_3',['k_from_T',['../classpism_1_1energy_1_1enthSystemCtx_aab42b4e5b9aef1b2345b54c521c29c79.html#aab42b4e5b9aef1b2345b54c521c29c79',1,'pism::energy::enthSystemCtx']]],

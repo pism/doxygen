@@ -1,3 +1,7 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" href="$structpism_1_1OutputWriter_1_1Impl.html" title=" " alt="" coords="5,5,152,45"/>
+<area shape="rect" id="Node000000" href="$classpism_1_1OutputWriter.html" title=" " alt="" coords="5,31,152,56"/>
+<area shape="rect" id="Node000001" href="$classpism_1_1SynchronousOutputWriter.html" title=" " alt="" coords="200,5,429,31"/>
+<area shape="poly" id="edge346_Node000000_Node000001" title=" " alt="" coords="166,31,199,28,200,33,166,37"/>
+<area shape="rect" id="Node000002" href="$classpism_1_1YacOutputWriter.html" title=" " alt="" coords="231,55,398,80"/>
+<area shape="poly" id="edge347_Node000000_Node000002" title=" " alt="" coords="167,50,231,56,231,62,166,55"/>
 </map>

@@ -29,7 +29,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">PISM, A Parallel Ice Sheet Model<span id="projectnumber">&#160;2.3.2-6314953b1 committed by Constantine Khrulev on 2026-08-11</span>
+   <div id="projectname">PISM, A Parallel Ice Sheet Model<span id="projectnumber">&#160;2.3.3-d9dd21c10 committed by Constantine Khrulev on 2026-10-13</span>
    </div>
   </td>
  </tr>
@@ -179,6 +179,7 @@ $(function() {
           <tr><td class="navtab"><a class="navtab" href="namespacepism_a7557b8ef09dc1f207c91ed1b7d208f1d.html#a7557b8ef09dc1f207c91ed1b7d208f1d">exactFG</a></td></tr>
           <tr><td class="navtab"><a class="navtab" href="namespacepism_a92f3a55b48132e4518dbf198bf65fe2c.html#a92f3a55b48132e4518dbf198bf65fe2c">exactP</a></td></tr>
           <tr><td class="navtab"><a class="navtab" href="namespacepism_ac4d4f0aa0c43660e0fa24d83a3c01674.html#ac4d4f0aa0c43660e0fa24d83a3c01674">exactP_list</a></td></tr>
+          <tr><td class="navtab"><a class="navtab" href="namespacepism_aa0453e764942f6ecae5f61dd38bc623a.html#aa0453e764942f6ecae5f61dd38bc623a">extract_reference_date</a></td></tr>
           <tr><td class="navtab"><a class="navtab" href="namespacepism_a0a40d97bfbeb010c37b48a8146151e1c.html#a0a40d97bfbeb010c37b48a8146151e1c">F</a></td></tr>
           <tr><td class="navtab"><a class="navtab" href="namespacepism_a200b1c89a64c718f6b0f585508e55172.html#a200b1c89a64c718f6b0f585508e55172">F</a></td></tr>
           <tr><td class="navtab"><a class="navtab" href="namespacepism_aef88c11fa8f9c01d3d5332b2381525ba.html#aef88c11fa8f9c01d3d5332b2381525ba">fftfreq</a></td></tr>
@@ -282,12 +283,12 @@ $(function() {
           <tr><td class="navtab"><a class="navtab" href="namespacepism_ae21a96f74bea9e3b9d668218bdc86ae8.html#ae21a96f74bea9e3b9d668218bdc86ae8">orthographic_to_proj</a></td></tr>
           <tr><td class="navtab"><a class="navtab" href="namespacepism_a4ccb664c677c49e48244f255a428014e.html#a4ccb664c677c49e48244f255a428014e">p3</a></td></tr>
           <tr><td class="navtab"><a class="navtab" href="namespacepism_a26b6572d9eefaf4900f4f9a270993068.html#a26b6572d9eefaf4900f4f9a270993068">p4</a></td></tr>
-          <tr><td class="navtab"><a class="navtab" href="namespacepism_ab901b1b53425e7a7595112fd3a6632ef.html#ab901b1b53425e7a7595112fd3a6632ef">parse_date</a></td></tr>
           <tr><td class="navtab"><a class="navtab" href="namespacepism_a4dc160b1fa519a723c767326bc8deff3.html#a4dc160b1fa519a723c767326bc8deff3">parse_epsg</a></td></tr>
           <tr><td class="navtab"><a class="navtab" href="namespacepism_abc1cb9ef76e45b226853f53220341c79.html#abc1cb9ef76e45b226853f53220341c79">parse_integer</a></td></tr>
           <tr><td class="navtab"><a class="navtab" href="namespacepism_a463a95882cb9d477dfcdb460e8761f81.html#a463a95882cb9d477dfcdb460e8761f81">parse_integer_list</a></td></tr>
           <tr><td class="navtab"><a class="navtab" href="namespacepism_a1235eff7211812acc70b877e83b7d027.html#a1235eff7211812acc70b877e83b7d027">parse_number</a></td></tr>
           <tr><td class="navtab"><a class="navtab" href="namespacepism_a4cf97b8411d9d16d3d522e41eaec1c45.html#a4cf97b8411d9d16d3d522e41eaec1c45">parse_number_list</a></td></tr>
+          <tr><td class="navtab"><a class="navtab" href="namespacepism_a4c0727f5579fab1bcc3edd94674b9205.html#a4c0727f5579fab1bcc3edd94674b9205">parse_time_spec</a></td></tr>
           <tr><td class="navtab"><a class="navtab" href="namespacepism_a6895845e9e6469e24c45fa504edd79a3.html#a6895845e9e6469e24c45fa504edd79a3">part_grid_threshold_thickness</a></td></tr>
           <tr><td class="navtab"><a class="navtab" href="namespacepism_adf201a7f12942b773dbc42ce86508f3c.html#adf201a7f12942b773dbc42ce86508f3c">pism_is_valid_calendar_name</a></td></tr>
           <tr><td class="navtab"><a class="navtab" href="namespacepism_ad297ee1bd43796033b2c33fefaf10ba7.html#ad297ee1bd43796033b2c33fefaf10ba7">pism_type_to_nc_type</a></td></tr>
@@ -418,9 +419,9 @@ $(function() {
 <p>Check if the modeled time interval is a subset of the time interval in a forcing file.</p>
 <p>Returns silently if it is, otherwise throws an exception with an error message. </p>
 
-<p class="definition">Definition at line <a class="el" href="Time_8cc_source.html#l00949">949</a> of file <a class="el" href="Time_8cc_source.html">Time.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Time_8cc_source.html#l00903">903</a> of file <a class="el" href="Time_8cc_source.html">Time.cc</a>.</p>
 
-<p class="reference">References <a class="el" href="Time_8cc_source.html#l00849">pism::Time::date()</a>, <a class="el" href="Time_8cc_source.html#l00469">pism::Time::end()</a>, <a class="el" href="error__handling_8cc_source.html#l00047">pism::RuntimeError::formatted()</a>, <a class="el" href="error__handling_8hh_source.html#l00043">PISM_ERROR_LOCATION</a>, and <a class="el" href="Time_8cc_source.html#l00465">pism::Time::start()</a>.</p>
+<p class="reference">References <a class="el" href="Time_8cc_source.html#l00803">pism::Time::date()</a>, <a class="el" href="Time_8cc_source.html#l00423">pism::Time::end()</a>, <a class="el" href="error__handling_8cc_source.html#l00047">pism::RuntimeError::formatted()</a>, <a class="el" href="error__handling_8hh_source.html#l00043">PISM_ERROR_LOCATION</a>, and <a class="el" href="Time_8cc_source.html#l00419">pism::Time::start()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="Forcing_8cc_source.html#l00238">pism::array::Forcing::init()</a>, and <a class="el" href="ScalarForcing_8cc_source.html#l00069">pism::ScalarForcing::initialize()</a>.</p>
 
